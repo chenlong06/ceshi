@@ -14,6 +14,7 @@ void main() {
 
     scanner.close();
     System.out.println("");
+    System.out.println("ceshi");
 }
 
 /**
